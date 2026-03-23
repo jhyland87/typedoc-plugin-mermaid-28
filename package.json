@@ -1,0 +1,39 @@
+{
+  "name": "typedoc-plugin-mermaid-28",
+  "version": "1.0.0",
+  "description": "TypeDoc 0.28+ plugin for rendering Mermaid diagrams with pan & zoom support",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "src/"
+  ],
+  "keywords": [
+    "typedoc",
+    "typedoc-plugin",
+    "mermaid",
+    "mermaid.js",
+    "diagram",
+    "flowchart",
+    "documentation",
+    "pan-zoom"
+  ],
+  "author": "Justin Hyland",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jhyland87/typedoc-plugin-mermaid-28.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jhyland87/typedoc-plugin-mermaid-28/issues"
+  },
+  "homepage": "https://github.com/jhyland87/typedoc-plugin-mermaid-28#readme",
+  "peerDependencies": {
+    "typedoc": ">=0.28.0"
+  },
+  "devDependencies": {
+    "typedoc": "^0.28.0"
+  }
+}
